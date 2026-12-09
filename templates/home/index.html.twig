@@ -1,0 +1,50 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Hello HomeController!
+{% endblock %}
+
+{% block body %}
+	<!-- Work -->
+	<article id="work" class="panel">
+		<header>
+			<h2>Work</h2>
+		</header>
+		<p>
+			Phasellus enim sapien, blandit ullamcorper elementum eu, condimentum eu elit.
+															Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia
+															luctus elit eget interdum.
+		</p>
+		<section>
+			<div class="row">
+				{% for movie in movies %}
+					<div class="col-4 col-6-medium col-12-small">
+						<a href="#" class="image fit"><img src="{{asset('/images/movies/' ~ movie.poster) }}" alt=""></a>
+					</div>
+
+
+				{% endfor %}
+
+			</div>
+		</section>
+	</article>
+
+	<!-- Actor -->
+	<article id="work" class="panel">
+		<header>
+			<h2>Actor</h2>
+		</header>
+		<p>
+			Phasellus enim sapien, blandit ullamcorper elementum eu, condimentum eu elit.
+															Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia
+															luctus elit eget interdum.
+		</p>
+		<section>
+			<div class="row">
+				{% for actor in actors %}
+					<div class="col-4 col-6-medium col-12-small">
+						<a href="#" class="image fit"><img src="{{asset('/images/actors/' ~ actor.picture) }}" alt=""></a>
+					</div</div>
+				{% endfor %}
+		</section>
+	</article>
+{% endblock %}
